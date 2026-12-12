@@ -258,7 +258,7 @@
     "@typescript-eslint/parser": "^5.45.0",
     "@vscode/vsce": "4.0.0",
     "eslint": "^8.28.0",
-    "ovsx": "1.2.0",
+    "ovsx": "1.4.0",
     "typescript": "^5.9.3"
   }
 }
