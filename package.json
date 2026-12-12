@@ -234,7 +234,13 @@
       }
     }
   },
-  "packageManager": "pnpm@12.16.1",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12.0.0",
+      "onFail": "ignore"
+    }
+  },
   "scripts": {
     "package": "vsce package --no-dependencies --allow-star-activation",
     "install-vsix": "code --install-extension",
