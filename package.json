@@ -58,16 +58,16 @@
     "watch": "pnpm run build --watch --sourcemap"
   },
   "devDependencies": {
-    "@pob/eslint-config": "68.9.0",
-    "@pob/root": "29.2.0",
+    "@pob/eslint-config": "68.10.0",
+    "@pob/root": "29.5.0",
     "@types/node": "24.19.4",
     "@types/vscode": "1.74.0",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vscode/vsce": "4.1.1",
     "esbuild": "0.28.2",
-    "eslint": "10.16.0",
-    "ovsx": "1.4.0",
-    "tsrs": "7.1.0-rc.2",
+    "eslint": "10.17.0",
+    "ovsx": "1.5.0",
+    "tsrs": "7.1.0-rc.5",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "commitlint": {

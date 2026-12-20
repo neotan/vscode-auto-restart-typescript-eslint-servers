@@ -8,8 +8,9 @@ on:
       - "renovate/prettier-**"
       - "renovate/major-prettier"
 
+# the commit is pushed with PUSH_DEPLOY_KEY: the GITHUB_TOKEN only reads
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   run-format:
