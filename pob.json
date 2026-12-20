@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/@pob/root/pob.schema.json",
+  "project": {
+    "type": "app",
+    "packageManager": "pnpm",
+    "ci": true
+  },
+  "app": {
+    "type": "vscode-extension",
+    "testing": false
+  },
+  "renovate": {
+    "enable": true
+  },
+  "build": {
+    "typescript": true
+  }
+}

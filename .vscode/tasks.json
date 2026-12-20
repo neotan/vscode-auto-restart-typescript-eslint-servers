@@ -1,20 +1,173 @@
-// See https://go.microsoft.com/fwlink/?LinkId=733558
-// for the documentation about the tasks.json format
 {
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"type": "npm",
-			"script": "watch",
-			"problemMatcher": "$tsc-watch",
-			"isBackground": true,
-			"presentation": {
-				"reveal": "never"
-			},
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			}
-		}
-	]
+  // See https://go.microsoft.com/fwlink/?LinkId=733558
+  // for the documentation about the tasks.json format
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "git: main",
+      "type": "shell",
+      "command": "git main",
+      "group": {
+        "kind": "none"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "close": true,
+        "panel": "dedicated"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "build",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "build",
+      "group": "build",
+      "presentation": {
+        "panel": "dedicated",
+        "group": "build",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "format",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "format",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "format:check",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "format:check",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "install-vsix",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "install-vsix",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "lint",
+      "group": "test",
+      "dependsOn": ["lint:eslint", "lint:oxlint", "tsc"]
+    },
+    {
+      "label": "lint:eslint",
+      "problemMatcher": ["$eslint-stylish"],
+      "type": "npm",
+      "script": "lint:eslint",
+      "group": "test",
+      "presentation": {
+        "close": true,
+        "revealProblems": "onProblem",
+        "panel": "dedicated",
+        "group": "test",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "lint:oxlint",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "lint:oxlint",
+      "group": "test",
+      "presentation": {
+        "panel": "dedicated",
+        "group": "test",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "package",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "package",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "prepare",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "prepare",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "tsc",
+      "problemMatcher": ["$tsc"],
+      "type": "npm",
+      "script": "tsc",
+      "group": "test",
+      "presentation": {
+        "close": true,
+        "revealProblems": "onProblem",
+        "panel": "dedicated",
+        "group": "test",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "tsc:go",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "tsc:go",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "vscode:prepublish",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "vscode:prepublish",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      }
+    },
+    {
+      "label": "watch",
+      "problemMatcher": [],
+      "type": "npm",
+      "script": "watch",
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true,
+        "isBackground": false
+      },
+      "isBackground": true
+    }
+  ]
 }
